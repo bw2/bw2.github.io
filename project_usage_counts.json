@@ -2,98 +2,98 @@
   "github_stars": {
     "broadinstitute/SpliceAI-lookup": {
       "count": 37,
-      "fetched_on": "2026-12-08"
+      "fetched_on": "2026-12-16"
     },
     "broadinstitute/flipbook": {
       "count": 23,
-      "fetched_on": "2026-12-08"
+      "fetched_on": "2026-12-16"
     },
     "broadinstitute/gnomad-browser": {
       "count": 92,
-      "fetched_on": "2026-12-08"
+      "fetched_on": "2026-12-16"
     },
     "broadinstitute/seqr": {
-      "count": 222,
-      "fetched_on": "2026-12-08"
+      "count": 223,
+      "fetched_on": "2026-12-16"
     },
     "broadinstitute/sma-finder": {
       "count": 15,
-      "fetched_on": "2026-12-08"
+      "fetched_on": "2026-12-16"
     },
     "broadinstitute/str-analysis": {
       "count": 53,
-      "fetched_on": "2026-12-08"
+      "fetched_on": "2026-12-16"
     },
     "broadinstitute/trexplorer-catalog": {
       "count": 20,
-      "fetched_on": "2026-12-08"
+      "fetched_on": "2026-12-16"
     },
     "bw2/ConfigArgParse": {
       "count": 764,
-      "fetched_on": "2026-12-08"
+      "fetched_on": "2026-12-16"
     },
     "bw2/ExpansionHunter": {
       "count": 20,
-      "fetched_on": "2026-12-08"
+      "fetched_on": "2026-12-16"
     }
   },
   "google_scholar_citations": {
     "Defining a tandem repeat catalog and variation clusters for genome-wide analyses and population databases": {
       "cited_by_url": "https://scholar.google.com/scholar?cites=8905969213586050368",
-      "count": 27,
-      "fetched_on": "2026-11-17"
+      "count": 33,
+      "fetched_on": "2026-12-16"
     },
     "Diagnosing missed cases of spinal muscular atrophy in genome, exome, and panel sequencing data sets": {
       "cited_by_url": "https://scholar.google.com/scholar?cites=9736194330297635545,15246350528695278218",
       "count": 12,
-      "fetched_on": "2026-11-17"
+      "fetched_on": "2026-12-16"
     },
     "Insights from a genome-wide truth set of tandem repeat variation": {
       "cited_by_url": "https://scholar.google.com/scholar?cites=421910160160465218",
       "count": 16,
-      "fetched_on": "2026-11-17"
+      "fetched_on": "2026-12-16"
     },
     "The mutational constraint spectrum quantified from variation in 141,456 humans": {
       "cited_by_url": "https://scholar.google.com/scholar?cites=2973153514797288238,7612976847593149730,11824198349350444369",
-      "count": 11947,
-      "fetched_on": "2026-11-17"
+      "count": 12169,
+      "fetched_on": "2026-12-16"
     },
     "seqr: A web-based analysis and collaboration tool for rare disease genomics": {
       "cited_by_url": "https://scholar.google.com/scholar?cites=2764357361710126723",
-      "count": 149,
-      "fetched_on": "2026-11-17"
+      "count": 155,
+      "fetched_on": "2026-12-16"
     }
   },
   "weekly_visitors": {
     "genelookup.broadinstitute.org": {
-      "averaged_from": "2026-09-14",
-      "averaged_to": "2026-12-06",
-      "count": 58,
-      "fetched_on": "2026-12-08"
+      "averaged_from": "2026-09-21",
+      "averaged_to": "2026-12-13",
+      "count": 59,
+      "fetched_on": "2026-12-16"
     },
     "liftover.broadinstitute.org": {
-      "averaged_from": "2026-09-14",
-      "averaged_to": "2026-12-06",
-      "count": 1258,
-      "fetched_on": "2026-12-08"
+      "averaged_from": "2026-09-21",
+      "averaged_to": "2026-12-13",
+      "count": 1249,
+      "fetched_on": "2026-12-16"
     },
     "seqr.broadinstitute.org": {
-      "averaged_from": "2026-09-14",
-      "averaged_to": "2026-12-06",
-      "count": 150,
-      "fetched_on": "2026-12-08"
+      "averaged_from": "2026-09-21",
+      "averaged_to": "2026-12-13",
+      "count": 149,
+      "fetched_on": "2026-12-16"
     },
     "spliceailookup.broadinstitute.org": {
-      "averaged_from": "2026-09-14",
-      "averaged_to": "2026-12-06",
-      "count": 8647,
-      "fetched_on": "2026-12-08"
+      "averaged_from": "2026-09-21",
+      "averaged_to": "2026-12-13",
+      "count": 8820,
+      "fetched_on": "2026-12-16"
     },
     "trexplorer.broadinstitute.org": {
-      "averaged_from": "2026-09-14",
-      "averaged_to": "2026-12-06",
-      "count": 103,
-      "fetched_on": "2026-12-08"
+      "averaged_from": "2026-09-21",
+      "averaged_to": "2026-12-13",
+      "count": 104,
+      "fetched_on": "2026-12-16"
     }
   }
 }
