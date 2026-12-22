@@ -2,39 +2,39 @@
   "github_stars": {
     "broadinstitute/SpliceAI-lookup": {
       "count": 37,
-      "fetched_on": "2026-12-16"
+      "fetched_on": "2026-12-22"
     },
     "broadinstitute/flipbook": {
       "count": 23,
-      "fetched_on": "2026-12-16"
+      "fetched_on": "2026-12-22"
     },
     "broadinstitute/gnomad-browser": {
       "count": 92,
-      "fetched_on": "2026-12-16"
+      "fetched_on": "2026-12-22"
     },
     "broadinstitute/seqr": {
-      "count": 223,
-      "fetched_on": "2026-12-16"
+      "count": 222,
+      "fetched_on": "2026-12-22"
     },
     "broadinstitute/sma-finder": {
       "count": 15,
-      "fetched_on": "2026-12-16"
+      "fetched_on": "2026-12-22"
     },
     "broadinstitute/str-analysis": {
       "count": 53,
-      "fetched_on": "2026-12-16"
+      "fetched_on": "2026-12-22"
     },
     "broadinstitute/trexplorer-catalog": {
       "count": 20,
-      "fetched_on": "2026-12-16"
+      "fetched_on": "2026-12-22"
     },
     "bw2/ConfigArgParse": {
       "count": 764,
-      "fetched_on": "2026-12-16"
+      "fetched_on": "2026-12-22"
     },
     "bw2/ExpansionHunter": {
       "count": 20,
-      "fetched_on": "2026-12-16"
+      "fetched_on": "2026-12-22"
     }
   },
   "google_scholar_citations": {
@@ -66,34 +66,34 @@
   },
   "weekly_visitors": {
     "genelookup.broadinstitute.org": {
-      "averaged_from": "2026-09-21",
-      "averaged_to": "2026-12-13",
+      "averaged_from": "2026-09-28",
+      "averaged_to": "2026-12-20",
       "count": 59,
-      "fetched_on": "2026-12-16"
+      "fetched_on": "2026-12-22"
     },
     "liftover.broadinstitute.org": {
-      "averaged_from": "2026-09-21",
-      "averaged_to": "2026-12-13",
-      "count": 1249,
-      "fetched_on": "2026-12-16"
+      "averaged_from": "2026-09-28",
+      "averaged_to": "2026-12-20",
+      "count": 1242,
+      "fetched_on": "2026-12-22"
     },
     "seqr.broadinstitute.org": {
-      "averaged_from": "2026-09-21",
-      "averaged_to": "2026-12-13",
-      "count": 149,
-      "fetched_on": "2026-12-16"
+      "averaged_from": "2026-09-28",
+      "averaged_to": "2026-12-20",
+      "count": 147,
+      "fetched_on": "2026-12-22"
     },
     "spliceailookup.broadinstitute.org": {
-      "averaged_from": "2026-09-21",
-      "averaged_to": "2026-12-13",
-      "count": 8820,
-      "fetched_on": "2026-12-16"
+      "averaged_from": "2026-09-28",
+      "averaged_to": "2026-12-20",
+      "count": 8959,
+      "fetched_on": "2026-12-22"
     },
     "trexplorer.broadinstitute.org": {
-      "averaged_from": "2026-09-21",
-      "averaged_to": "2026-12-13",
-      "count": 104,
-      "fetched_on": "2026-12-16"
+      "averaged_from": "2026-09-28",
+      "averaged_to": "2026-12-20",
+      "count": 103,
+      "fetched_on": "2026-12-22"
     }
   }
 }
